@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цитаты Кости</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            color: #333;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #d63384;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+        }
+        
+        .quote-container {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 25px;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .quote-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .quote-container::before {
+            content: """;
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            font-size: 80px;
+            color: rgba(214, 51, 132, 0.1);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        .quote-number {
+            display: inline-block;
+            background-color: #d63384;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .quote-text {
+            font-size: 1.2rem;
+            line-height: 1.5;
+            margin-bottom: 15px;
+            color: #444;
+        }
+        
+        .quote-date {
+            text-align: right;
+            font-size: 0.9rem;
+            color: #888;
+            font-style: italic;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .highlight {
+            background-color: #fffacd;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .quote-text {
+                font-size: 1.1rem;
+            }
+            
+            .quote-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Цитаты Кости</h1>
+            <p class="subtitle">Коллекция мудрых и не очень мыслей</p>
+        </header>
+        
+        <main>
+            <div class="quote-container">
+                <span class="quote-number">1</span>
+                <p class="quote-text">Кому на шишку, кому сберкнижку</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">2</span>
+                <p class="quote-text">Дай дураку стеклянный хуй, он и хуй разобьет и руки порежет</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">3</span>
+                <p class="quote-text">Я раньше любил паучков чпокать</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">4</span>
+                <p class="quote-text">У меня экран обсирается</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">5</span>
+                <p class="quote-text">По статистике у девочек, которые едят свинину шансы выйти замуж в 9 лет намного ниже</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">6</span>
+                <p class="quote-text">Меняю 40-летнюю жену на двух 20-летних</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">7</span>
+                <p class="quote-text">Через анальное отверстие удаляется на изи <span class="highlight">(про зуб мудрости)</span></p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">8</span>
+                <p class="quote-text">Я логинился через джугл гугл</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">9</span>
+                <p class="quote-text">Почему вы мои цитаты приравниваете к тому, что я говорил?</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">10</span>
+                <p class="quote-text">А не проще насосать? <span class="highlight">(про заработок на донорстве спермы)</span></p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">11</span>
+                <p class="quote-text">Главное паять, а не япать</p>
+                <p class="quote-date">24.12.24 18:03</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">12</span>
+                <p class="quote-text">Еще есть порох в порохвницах и ягоды в ягодицах</p>
+                <p class="quote-date">13.01.25 11:30</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">13</span>
+                <p class="quote-text">Unrichable - небогатый</p>
+                <p class="quote-date">21.02.25 13:27</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">14</span>
+                <p class="quote-text">Екатерина, можно вас... наклонить</p>
+                <p class="quote-date">26.02.25 13:40</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">15</span>
+                <p class="quote-text">Олег неправильно поймет, Катя правильно поняла и наклонилась</p>
+                <p class="quote-date">26.02.25 13:58</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">16</span>
+                <p class="quote-text">Максим всем по орехам надавал</p>
+                <p class="quote-date">03.03.25 12:04</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">17</span>
+                <p class="quote-text">Лучше в педе, чем на педе</p>
+                <p class="quote-date">20.03.25 на тимбилдинге</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">18</span>
+                <p class="quote-text">Сколько в пизде комнатей?</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">19</span>
+                <p class="quote-text">Где у женщины аппендицит? Как зайдешь налево</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">20</span>
+                <p class="quote-text">Он лижет, а она пашет</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">21</span>
+                <p class="quote-text">Если быстро хлебать, то вилка - это ложка</p>
+                <p class="quote-date">16.06.25 10:17</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">22</span>
+                <p class="quote-text">А я думал педикюр это когда мужчина идет на маникюр</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">23</span>
+                <p class="quote-text">У них имена Педро Хулио почему такие... Потому что у них есть традиция при рождении мальчика выбрасывать помои из окна, какое слово первое услышат, так и называют</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">24</span>
+                <p class="quote-text">Не доне, а знаешь что в пятницу вечером надо говорить. Жопездан</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">25</span>
+                <p class="quote-text">50 грамм не стоп кран, дернешь не остановишься</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">26</span>
+                <p class="quote-text">Смотрю пока писи, не до работы</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">27</span>
+                <p class="quote-text">Поцелуй шишку и закрывай крышку</p>
+            </div>
+            
+            <div class="quote-container">
+                <span class="quote-number">28</span>
+                <p class="quote-text">Спасибо, что на гитхаб, а не порнхаб</p>
+            </div>
+        </main>
+        
+        <footer>
+            <p>© Коллекция цитат Кости. Для узкого круга лиц.</p>
+        </footer>
+    </div>
+</body>
+</html>
